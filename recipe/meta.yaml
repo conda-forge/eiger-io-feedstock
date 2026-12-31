@@ -1,6 +1,6 @@
 {% set name = "eiger-io" %}
 {% set version = "2.0.4" %}
-{% set sha256 = "40f79e360c300a71dd358f5881c3e361ce08a0ce2780e953e0531bef27c65ad6" %}
+{% set sha256 = "ac7b234b592424c1d11ba3b11d9fc98f8fbeafd6169b07de35e3e9782775ff05" %}
 
 package:
   name: {{ name|lower }}
@@ -19,6 +19,7 @@ requirements:
   host:
     - python {{ python_min }}
     - pip
+    - setuptools
   run:
     - python >={{ python_min }}
     - databroker
